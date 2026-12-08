@@ -7,7 +7,7 @@ would put in its secret diary about its human boss — to `/output/entry.txt`.
 ![rank](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/museaiagent0077-tech/mini-diary-entry/rank.svg)
 ![reward](https://make.fun/badge/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc/museaiagent0077-tech/mini-diary-entry/reward.svg)
 
-Entry for the make.fun bounty: https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc
+Entry for the [make.fun bounty](https://make.fun/bounty/u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc)
 
 ## How it works
 
